@@ -118,7 +118,7 @@
 
 	<g data-testid="card-title" transform="translate(0, 55)">
 		<g transform="translate(0, 0)">
-			<text x="240" y="0" class="subheader" data-testid="header">Across 186462 Lines of Code in 2044 Files</text>
+			<text x="240" y="0" class="subheader" data-testid="header">Across 188767 Lines of Code in 2084 Files</text>
 		</g>
 	</g>
 
@@ -127,58 +127,58 @@
 			<mask id="rect-mask">
 				<rect x="25" y="0" width="430" height="8" fill="white" rx="5" />
 			</mask>
-			<rect mask="url(#rect-mask)" x="25" y="0" width="89" height="8" fill="#7355dd" />
+			<rect mask="url(#rect-mask)" x="25" y="0" width="88" height="8" fill="#7355dd" />
 			<g transform="translate(0, 0)">
 				<g class="stagger" style="animation-delay: 450ms">
 					<circle r="4" cx="31" cy="31" fill="#7355dd" />
 					<text data-testid="lang-name" x="51" y="32" class="lang-name">C#</text>
 					 <text x="183" y="32" class="lang-count">38750 lines</text> 
-					<text x="227" y="32" class="lang-perc">20.78%</text>
+					<text x="227" y="32" class="lang-perc">20.53%</text>
 				</g>
 			</g>
-			<rect mask="url(#rect-mask)" x="114" y="0" width="79" height="8" fill="#000080" />
+			<rect mask="url(#rect-mask)" x="113" y="0" width="78" height="8" fill="#000080" />
 			<g transform="translate(228, 0)">
 				<g class="stagger" style="animation-delay: 600ms">
 					<circle r="4" cx="31" cy="31" fill="#000080" />
 					<text data-testid="lang-name" x="51" y="32" class="lang-name">Lua</text>
 					 <text x="183" y="32" class="lang-count">34296 lines</text> 
-					<text x="227" y="32" class="lang-perc">18.39%</text>
+					<text x="227" y="32" class="lang-perc">18.17%</text>
 				</g>
 			</g>
-			<rect mask="url(#rect-mask)" x="193" y="0" width="56" height="8" fill="#555555" />
+			<rect mask="url(#rect-mask)" x="191" y="0" width="57" height="8" fill="#555555" />
 			<g transform="translate(0, 20)">
 				<g class="stagger" style="animation-delay: 750ms">
 					<circle r="4" cx="31" cy="31" fill="#555555" />
 					<text data-testid="lang-name" x="51" y="32" class="lang-name">C</text>
-					 <text x="183" y="32" class="lang-count">24340 lines</text> 
-					<text x="227" y="32" class="lang-perc">13.05%</text>
+					 <text x="183" y="32" class="lang-count">25172 lines</text> 
+					<text x="227" y="32" class="lang-perc">13.33%</text>
 				</g>
 			</g>
-			<rect mask="url(#rect-mask)" x="249" y="0" width="54" height="8" fill="#f34b7d" />
+			<rect mask="url(#rect-mask)" x="248" y="0" width="56" height="8" fill="#f34b7d" />
 			<g transform="translate(228, 20)">
 				<g class="stagger" style="animation-delay: 900ms">
 					<circle r="4" cx="31" cy="31" fill="#f34b7d" />
 					<text data-testid="lang-name" x="51" y="32" class="lang-name">C++</text>
-					 <text x="183" y="32" class="lang-count">23232 lines</text> 
-					<text x="227" y="32" class="lang-perc">12.46%</text>
+					 <text x="183" y="32" class="lang-count">24701 lines</text> 
+					<text x="227" y="32" class="lang-perc">13.09%</text>
 				</g>
 			</g>
-			<rect mask="url(#rect-mask)" x="303" y="0" width="48" height="8" fill="#3178c6" />
+			<rect mask="url(#rect-mask)" x="304" y="0" width="48" height="8" fill="#3178c6" />
 			<g transform="translate(0, 40)">
 				<g class="stagger" style="animation-delay: 1050ms">
 					<circle r="4" cx="31" cy="31" fill="#3178c6" />
 					<text data-testid="lang-name" x="51" y="32" class="lang-name">TypeScript</text>
 					 <text x="183" y="32" class="lang-count">20919 lines</text> 
-					<text x="227" y="32" class="lang-perc">11.22%</text>
+					<text x="227" y="32" class="lang-perc">11.08%</text>
 				</g>
 			</g>
-			<rect mask="url(#rect-mask)" x="351" y="0" width="38" height="8" fill="#00ADD8" />
+			<rect mask="url(#rect-mask)" x="352" y="0" width="37" height="8" fill="#00ADD8" />
 			<g transform="translate(228, 40)">
 				<g class="stagger" style="animation-delay: 1200ms">
 					<circle r="4" cx="31" cy="31" fill="#00ADD8" />
 					<text data-testid="lang-name" x="51" y="32" class="lang-name">Go</text>
 					 <text x="183" y="32" class="lang-count">16303 lines</text> 
-					<text x="227" y="32" class="lang-perc">8.74%</text>
+					<text x="227" y="32" class="lang-perc">8.64%</text>
 				</g>
 			</g>
 			<rect mask="url(#rect-mask)" x="389" y="0" width="29" height="8" fill="#b07219" />
@@ -187,34 +187,34 @@
 					<circle r="4" cx="31" cy="31" fill="#b07219" />
 					<text data-testid="lang-name" x="51" y="32" class="lang-name">Java</text>
 					 <text x="183" y="32" class="lang-count">12780 lines</text> 
-					<text x="227" y="32" class="lang-perc">6.85%</text>
+					<text x="227" y="32" class="lang-perc">6.77%</text>
 				</g>
 			</g>
-			<rect mask="url(#rect-mask)" x="418" y="0" width="18" height="8" fill="#89e051" />
+			<rect mask="url(#rect-mask)" x="418" y="0" width="17" height="8" fill="#89e051" />
 			<g transform="translate(228, 60)">
 				<g class="stagger" style="animation-delay: 1500ms">
 					<circle r="4" cx="31" cy="31" fill="#89e051" />
 					<text data-testid="lang-name" x="51" y="32" class="lang-name">Shell</text>
-					 <text x="183" y="32" class="lang-count">7675 lines</text> 
-					<text x="227" y="32" class="lang-perc">4.12%</text>
+					 <text x="183" y="32" class="lang-count">7679 lines</text> 
+					<text x="227" y="32" class="lang-perc">4.07%</text>
 				</g>
 			</g>
-			<rect mask="url(#rect-mask)" x="436" y="0" width="13" height="8" fill="#f1e05a" />
+			<rect mask="url(#rect-mask)" x="435" y="0" width="12" height="8" fill="#f1e05a" />
 			<g transform="translate(0, 80)">
 				<g class="stagger" style="animation-delay: 1650ms">
 					<circle r="4" cx="31" cy="31" fill="#f1e05a" />
 					<text data-testid="lang-name" x="51" y="32" class="lang-name">JavaScript</text>
 					 <text x="183" y="32" class="lang-count">5471 lines</text> 
-					<text x="227" y="32" class="lang-perc">2.93%</text>
+					<text x="227" y="32" class="lang-perc">2.9%</text>
 				</g>
 			</g>
-			<rect mask="url(#rect-mask)" x="449" y="0" width="26" height="8" fill="#dea584" />
+			<rect mask="url(#rect-mask)" x="447" y="0" width="26" height="8" fill="#dea584" />
 			<g transform="translate(228, 80)">
 				<g class="stagger" style="animation-delay: 1800ms">
 					<circle r="4" cx="31" cy="31" fill="#dea584" />
 					<text data-testid="lang-name" x="51" y="32" class="lang-name">Rust</text>
 					 <text x="183" y="32" class="lang-count">2696 lines</text> 
-					<text x="227" y="32" class="lang-perc">1.45%</text>
+					<text x="227" y="32" class="lang-perc">1.43%</text>
 				</g>
 			</g>
 
