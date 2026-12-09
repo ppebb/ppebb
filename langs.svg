@@ -118,7 +118,7 @@
 
 	<g data-testid="card-title" transform="translate(0, 55)">
 		<g transform="translate(0, 0)">
-			<text x="240" y="0" class="subheader" data-testid="header">Across 189120 Lines of Code in 2092 Files</text>
+			<text x="240" y="0" class="subheader" data-testid="header">Across 189122 Lines of Code in 2093 Files</text>
 		</g>
 	</g>
 
@@ -195,7 +195,7 @@
 				<g class="stagger" style="animation-delay: 1500ms">
 					<circle r="4" cx="31" cy="31" fill="#89e051" />
 					<text data-testid="lang-name" x="51" y="32" class="lang-name">Shell</text>
-					 <text x="183" y="32" class="lang-count">7679 lines</text> 
+					 <text x="183" y="32" class="lang-count">7681 lines</text> 
 					<text x="227" y="32" class="lang-perc">4.06%</text>
 				</g>
 			</g>
